@@ -6,6 +6,9 @@ Performed end-to-end manual functional testing of the FriloBridge real estate we
 ## Website
 https://frilobridge.com/
 
+## QA Test Reoprt
+https://drive.google.com/file/d/11ID1VRYE_I4i7dZm69om99OIwS98f1JF/view?usp=sharing
+
 ## Testing Scope
 - Home
 - Rent Property (Bangalore)
